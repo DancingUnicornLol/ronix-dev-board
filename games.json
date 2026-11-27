@@ -1,0 +1,2044 @@
+{
+ "title": "Ronix Dev Board",
+ "generated": "2026-11-26",
+ "games": [
+  {
+   "order": 1,
+   "universeId": 10766972131,
+   "placeId": 120219252362013,
+   "name": "Throw Food For Animals",
+   "creator": "Goofy Chupacabra",
+   "created": "2026-09-18",
+   "genre": "Simulation",
+   "maxPlayers": 5,
+   "playing": 143642,
+   "visits": 478777622,
+   "icon": "https://tr.rbxcdn.com/180DAY-ba6a8cb09b34cc51a3e13c9a99be8921/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-e8b4deada30535db18163fe79a016492/768/432/Image/Png/noFilter",
+   "description": "🍖 Welcome to Throw Food for Animals!\n\nHow to Play:\n🥕 Throw food as far as you can\n🦁 Attract and collect animals from different areas\n💰 Earn money from your animals\n🍔 Buy better food to attract rarer animals\n💪 Train on pull-up stands to gain Throw Power\n🌍 Reach new areas with stronger and rarer animals",
+   "tips": [
+    "Same studio layout as Shoot Arrows For Animals: train, throw, collect, buy. Build one core and reuse it.",
+    "Training has a 2x tap bonus that pops up. Most scripts click it automatically."
+   ],
+   "scripts": 22,
+   "unverified": false,
+   "groups": [
+    {
+     "name": "Throwing",
+     "items": [
+      {
+       "id": "auto-throw-with-a-perfect-meter",
+       "text": "Auto Throw with a perfect meter",
+       "how": "Throws by itself and always hits the top of the throw bar.",
+       "proven": true
+      },
+      {
+       "id": "instant-throw",
+       "text": "Instant Throw",
+       "how": "Skips the throw animation so each throw is quicker.",
+       "proven": true
+      },
+      {
+       "id": "choose-the-target-area",
+       "text": "Choose the target area",
+       "how": "Throw at a picked area, or the best area the player can reach.",
+       "proven": true
+      },
+      {
+       "id": "auto-use-super-throws",
+       "text": "Auto use Super Throws",
+       "how": "Uses saved super throws automatically.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Training",
+     "items": [
+      {
+       "id": "auto-train-on-the-pull-up-stand",
+       "text": "Auto Train on the pull-up stand",
+       "how": "Does pull-ups to raise Throw Power.",
+       "proven": true
+      },
+      {
+       "id": "auto-click-the-2x-training-bonus",
+       "text": "Auto click the 2x training bonus",
+       "how": "Taps the 2x bonus as soon as it shows.",
+       "proven": true
+      },
+      {
+       "id": "train-and-throw-cycle",
+       "text": "Train and throw cycle",
+       "how": "Train for X seconds, then throw Y times, on repeat.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Shop and upgrades",
+     "items": [
+      {
+       "id": "auto-buy-and-equip-the-best-food",
+       "text": "Auto Buy and Equip the best food",
+       "how": "Buys better food when affordable and equips it.",
+       "proven": true
+      },
+      {
+       "id": "auto-upgrade-the-training-stand",
+       "text": "Auto Upgrade the training stand",
+       "how": "Upgrades the pull-up stand when affordable.",
+       "proven": true
+      },
+      {
+       "id": "auto-upgrade-the-plot",
+       "text": "Auto Upgrade the plot",
+       "how": "Upgrades the animal plot when affordable.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Animals and rewards",
+     "items": [
+      {
+       "id": "auto-equip-the-best-animals",
+       "text": "Auto Equip the best animals",
+       "how": "Keeps the best earning animals placed.",
+       "proven": true
+      },
+      {
+       "id": "auto-sell-animals-with-a-rarity-and-mutation-filter",
+       "text": "Auto Sell animals with a rarity and mutation filter",
+       "how": "Sells extras but keeps the picked rarities and mutations.",
+       "proven": true
+      },
+      {
+       "id": "auto-index",
+       "text": "Auto Index",
+       "how": "Throws at areas that still have animals missing from the index, and claims index rewards.",
+       "proven": true
+      },
+      {
+       "id": "auto-claim-free-rewards-and-offline-earnings",
+       "text": "Auto claim free rewards and offline earnings",
+       "how": "Collects free gifts and money earned while offline.",
+       "proven": true
+      },
+      {
+       "id": "anti-afk",
+       "text": "Anti AFK",
+       "how": "Stops the 20 minute idle kick.",
+       "proven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "universeId": 7660436108,
+   "placeId": 107573139811370,
+   "name": "[🦃Thanksgiving🦃] Anime Crusaders X",
+   "creator": "32x",
+   "created": "2025-05-07",
+   "genre": "Strategy",
+   "maxPlayers": 30,
+   "playing": 108450,
+   "visits": 148645199,
+   "icon": "https://tr.rbxcdn.com/180DAY-326d4dd4a96113711cb52740b282e9e0/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-a9bfb55aa6d92ddab0cc800f342c35da/768/432/Image/Png/noFilter",
+   "description": "💫  NEW CODE at 450K Likes 💫\n⭐ NEW CODE at 1M Favorites ⭐\n\n⚡ Dive into Anime Crusaders X, an exciting all anime tower defense adventure game.⚡\n\nA catastrophic event has occurred that summoned countless threats in multiple worlds... but it also brought all the heroes together, and they need your help! 😱\nCan you summon the strongest heroes and save these worlds together? 👊\n\n✨Collect powerful, unique characters to help you fight!\n⚔️Lead a team of anime units to defend against waves of enemies, tower defense style!\n💪Level up your units to unlock amazing abilities and build your own unique squad!\n\n❤️ Join our communications server to stay updated with exclusive codes, news, and sneak peeks. ❤️\n\n⭐ Join the group and like the game for extra starting GEMS + REROLLS! ⭐\nDon't forget to leave a 👍 and ⭐.",
+   "tips": [
+    "Every match is a new server, so the script must load itself again after each teleport.",
+    "Same genre as Anime Vanguards and Anime Expeditions. Check those hubs for the join and placement code."
+   ],
+   "scripts": 10,
+   "unverified": false,
+   "groups": [
+    {
+     "name": "In the match",
+     "items": [
+      {
+       "id": "auto-join-a-mode",
+       "text": "Auto Join a mode",
+       "how": "Joins Story, Legend, Raid, Infinite or Infinity Castle on its own.",
+       "proven": true
+      },
+      {
+       "id": "auto-play",
+       "text": "Auto Play",
+       "how": "Places and upgrades units by itself on any map.",
+       "proven": true
+      },
+      {
+       "id": "auto-upgrade-units",
+       "text": "Auto Upgrade units",
+       "how": "Upgrades placed units when there is money.",
+       "proven": true
+      },
+      {
+       "id": "auto-use-unit-abilities",
+       "text": "Auto use unit abilities",
+       "how": "Fires unit abilities when they are ready.",
+       "proven": true
+      },
+      {
+       "id": "auto-pick-cards",
+       "text": "Auto pick cards",
+       "how": "Picks the in-match card choices.",
+       "proven": true
+      },
+      {
+       "id": "auto-start-and-skip-waves",
+       "text": "Auto start and skip waves",
+       "how": "Votes start and skips waves.",
+       "proven": true
+      },
+      {
+       "id": "auto-replay-next-or-lobby",
+       "text": "Auto Replay, Next or Lobby",
+       "how": "After a win, replays, goes to the next stage or back to the lobby.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Macro",
+     "items": [
+      {
+       "id": "record-a-macro",
+       "text": "Record a macro",
+       "how": "Saves unit placements and upgrades while you play.",
+       "proven": true
+      },
+      {
+       "id": "play-a-macro",
+       "text": "Play a macro",
+       "how": "Replays a saved macro on the matching map.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "In the lobby",
+     "items": [
+      {
+       "id": "auto-summon-on-a-chosen-banner",
+       "text": "Auto Summon on a chosen banner",
+       "how": "Summons until a picked unit drops, then stops.",
+       "proven": true
+      },
+      {
+       "id": "skip-the-summon-animation",
+       "text": "Skip the summon animation",
+       "how": "Makes summoning fast.",
+       "proven": true
+      },
+      {
+       "id": "auto-sell-summons-by-rarity",
+       "text": "Auto Sell summons by rarity",
+       "how": "Sells pulls below a picked rarity.",
+       "proven": true
+      },
+      {
+       "id": "auto-equip-the-best-units",
+       "text": "Auto Equip the best units",
+       "how": "Equips the strongest team.",
+       "proven": true
+      },
+      {
+       "id": "auto-claim-quests-and-daily-rewards",
+       "text": "Auto claim quests and daily rewards",
+       "how": "Claims finished quests and daily rewards.",
+       "proven": true
+      },
+      {
+       "id": "redeem-codes",
+       "text": "Redeem codes",
+       "how": "Redeems the current codes.",
+       "proven": true
+      },
+      {
+       "id": "auto-rejoin-after-a-disconnect",
+       "text": "Auto rejoin after a disconnect",
+       "how": "Joins back and keeps farming.",
+       "proven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "universeId": 10773618503,
+   "placeId": 101277003916102,
+   "name": "Hyper Realistic Ragdoll",
+   "creator": "Emo Playworks",
+   "created": "2026-10-29",
+   "genre": "Simulation",
+   "maxPlayers": 1,
+   "playing": 83191,
+   "visits": 80119163,
+   "icon": "https://tr.rbxcdn.com/180DAY-53df62d0ff3e6885e50612cdc98e2548/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-e9fe3b050e80d05910d5a21319fe10f3/768/432/Image/Png/noFilter",
+   "description": "🩸 Hyper realistic ragdoll physics sandbox where every punch, shot and blast makes dummies stumble, limp and fall in a different way!\n\n🎯 Real ragdoll physics: each body part reacts on its own\n🦴 Shoot a leg and they limp, break it and they crawl\n✋ Grab dummies, swing them and throw them\n🔫 Unlock weapons: Katana, Sniper, Minigun, Rocket Launcher, Flamethrower and more\n💥 Destroy everything: walls, towers, trees and cars break apart\n🌪️ Start events: Tornado, Tsunami, Meteor Rain, Black Hole, animal raids\n🦖 Wild animals: shark, crocodile, bear, gorilla, T-Rex and more\n🧟 Zombies rise from the graveyard\n🎡 Machines: giant fan, rocket, cannon, crusher, Fight Ring\n💬 Talk to the dummies: they answer, follow orders and help each other\n🩹 Play medic: X-ray broken bones, heal and revive dummies\n🚗 Drive a car, Monster Truck or Battle Tank\n🌅 Pick your map, weather and time of day\n\n🎮 Supports PC, Mobile, Tablet and Console!",
+   "tips": [
+    "Unlock All only works for this player in this session (local). Say so in the UI.",
+    "KOs, daily tests and the stunt book are the progress people farm."
+   ],
+   "scripts": 9,
+   "unverified": false,
+   "groups": [
+    {
+     "name": "Farming",
+     "items": [
+      {
+       "id": "auto-ko-farm",
+       "text": "Auto KO Farm",
+       "how": "Spawns dummies in rounds and knocks them out for KOs.",
+       "proven": true
+      },
+      {
+       "id": "auto-finish-daily-tests",
+       "text": "Auto finish daily tests",
+       "how": "Completes and claims the daily tests.",
+       "proven": true
+      },
+      {
+       "id": "auto-complete-the-stunt-book",
+       "text": "Auto complete the stunt book",
+       "how": "Works through the stunt book stickers.",
+       "proven": true
+      },
+      {
+       "id": "auto-claim-calendar-playtime-and-group-rewards",
+       "text": "Auto claim calendar, playtime and group rewards",
+       "how": "Collects the free reward claims.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Sandbox",
+     "items": [
+      {
+       "id": "unlock-all-tools-this-session",
+       "text": "Unlock all tools (this session)",
+       "how": "Lets the player use every weapon and tool locally.",
+       "proven": true
+      },
+      {
+       "id": "start-any-event",
+       "text": "Start any event",
+       "how": "Starts events like Tornado or Meteor Rain without a charge.",
+       "proven": true
+      },
+      {
+       "id": "weapon-mods",
+       "text": "Weapon mods",
+       "how": "Fire rate, blast size, full auto and no recoil.",
+       "proven": true
+      },
+      {
+       "id": "kill-aura-and-fling-aura",
+       "text": "Kill aura and fling aura",
+       "how": "Hits or flings dummies around the player.",
+       "proven": true
+      },
+      {
+       "id": "dummy-controls",
+       "text": "Dummy controls",
+       "how": "Spawn, launch, freeze, heal, revive or bring all dummies.",
+       "proven": true
+      },
+      {
+       "id": "map-weather-and-time-changer",
+       "text": "Map, weather and time changer",
+       "how": "Switches the map, weather and time of day.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Player",
+     "items": [
+      {
+       "id": "god-mode",
+       "text": "God mode",
+       "how": "The player does not die.",
+       "proven": true
+      },
+      {
+       "id": "anti-ragdoll",
+       "text": "Anti ragdoll",
+       "how": "Keeps the player standing.",
+       "proven": true
+      },
+      {
+       "id": "fly-and-walk-speed",
+       "text": "Fly and Walk Speed",
+       "how": "Movement controls.",
+       "proven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": 4,
+   "universeId": 10770526777,
+   "placeId": 95105291546154,
+   "name": "100 Miles Down the River",
+   "creator": "goin with the flow",
+   "created": "2026-10-12",
+   "genre": "Survival",
+   "maxPlayers": 20,
+   "playing": 35556,
+   "visits": 27476769,
+   "icon": "https://tr.rbxcdn.com/180DAY-4e8b0a9cc582c58465457a037eca2f3b/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-27010dc33a7416263064d08e8c0376e7/768/432/Image/Png/noFilter",
+   "description": "No one has ever made it to Mile 100.\n\nBuild a raft with friends and ride the river.\n\nSomething in the storm is hunting you. Stay in the light.",
+   "tips": [
+    "The storm creature hunts anyone outside the light, so fires, beacons and flares are survival features.",
+    "Runs end at a game over vote, so auto vote keeps the farm going."
+   ],
+   "scripts": 4,
+   "unverified": false,
+   "groups": [
+    {
+     "name": "Farming",
+     "items": [
+      {
+       "id": "auto-chop-trees-and-deposit-wood",
+       "text": "Auto chop trees and deposit wood",
+       "how": "Chops trees in range and drops the wood on the raft.",
+       "proven": true
+      },
+      {
+       "id": "auto-pick-up-items-and-open-chests",
+       "text": "Auto pick up items and open chests",
+       "how": "Collects dropped items and loot chests.",
+       "proven": true
+      },
+      {
+       "id": "auto-collect-embers",
+       "text": "Auto collect embers",
+       "how": "Grabs embers for the fires.",
+       "proven": true
+      },
+      {
+       "id": "auto-fish",
+       "text": "Auto Fish",
+       "how": "Casts and reels by itself.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Raft",
+     "items": [
+      {
+       "id": "auto-paddle-and-steer",
+       "text": "Auto Paddle and Steer",
+       "how": "Moves the raft down the river by itself.",
+       "proven": true
+      },
+      {
+       "id": "auto-build-raft",
+       "text": "Auto Build Raft",
+       "how": "Builds raft parts from collected wood.",
+       "proven": true
+      },
+      {
+       "id": "auto-repair-raft",
+       "text": "Auto Repair raft",
+       "how": "Repairs damaged raft parts.",
+       "proven": true
+      },
+      {
+       "id": "auto-campfire-beacon-and-flare",
+       "text": "Auto campfire, beacon and flare",
+       "how": "Keeps the lights going so the creature stays away.",
+       "proven": true
+      },
+      {
+       "id": "stay-on-the-raft",
+       "text": "Stay on the raft",
+       "how": "Pulls the player back to the raft.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Survival",
+     "items": [
+      {
+       "id": "auto-eat-and-drink",
+       "text": "Auto Eat and Drink",
+       "how": "Eats and drinks brew below a set hunger.",
+       "proven": true
+      },
+      {
+       "id": "kill-aura-on-creatures",
+       "text": "Kill aura on creatures",
+       "how": "Hits creatures that come close.",
+       "proven": true
+      },
+      {
+       "id": "auto-revive-crew-and-respawn",
+       "text": "Auto Revive crew and respawn",
+       "how": "Revives teammates and respawns.",
+       "proven": true
+      },
+      {
+       "id": "auto-vote-play-again",
+       "text": "Auto vote play again",
+       "how": "Votes at game over so a new run starts.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Visuals and player",
+     "items": [
+      {
+       "id": "esp-for-items-embers-trees-threats-and-raft",
+       "text": "ESP for items, embers, trees, threats and raft",
+       "how": "Shows them through walls.",
+       "proven": true
+      },
+      {
+       "id": "anti-afk",
+       "text": "Anti AFK",
+       "how": "Stops the idle kick.",
+       "proven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": 5,
+   "universeId": 10775182046,
+   "placeId": 129081220403721,
+   "name": "Throw a Seed",
+   "creator": "Fish Time Studios",
+   "created": "2026-11-07",
+   "genre": "Simulation",
+   "maxPlayers": 5,
+   "playing": 33281,
+   "visits": 26191560,
+   "icon": "https://tr.rbxcdn.com/180DAY-a10b9135fa6f00e43cea10ecf25eb399/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-426b4e704128091c001d8fb7ff48bc69/768/432/Image/Png/noFilter",
+   "description": "🌱 Throw a seed down the canyon and see what grows!\n\n🎯 Tap at the right moment to throw. The further your seed flies, the luckier your throw gets. Every zone it passes boosts your luck, from the Meadow all the way to Starlight Glade ✨ When it lands, a fully grown plant shoots up. Will it be a common bush or a 1 in a million Secret? 🍀\n\n💰 Put your plants in your garden and watch the money roll in, even while you're offline.\n\n💪 Do pull-ups to get stronger and throw even further. Upgrade your bar from Wood to 💎 Diamond, buy better seeds for more luck and grow your garden to fit more plants.\n\n🗺️ 15 zones to reach\n🌸 75+ plants across 10 rarities, from Common to Secret\n🌈 Huge sizes and rare mutations\n📖 Collect them all in the Index\n🎁 Free gifts and daily rewards\n\n🚀 How far can you throw?",
+   "tips": [
+    "The throw is graded on the client and the result is sent to the server, so a perfect throw is easy to force (Fishy Hub notes this).",
+    "Same train and throw loop as Throw Food For Animals."
+   ],
+   "scripts": 13,
+   "unverified": false,
+   "groups": [
+    {
+     "name": "Throwing",
+     "items": [
+      {
+       "id": "auto-perfect-throw",
+       "text": "Auto Perfect Throw",
+       "how": "Every throw lands as a perfect one.",
+       "proven": true
+      },
+      {
+       "id": "instant-throw",
+       "text": "Instant Throw",
+       "how": "Skips the throw cutscene.",
+       "proven": true
+      },
+      {
+       "id": "use-lucky-throws-and-luck-potions",
+       "text": "Use lucky throws and luck potions",
+       "how": "Uses saved lucky throws and owned potions.",
+       "proven": true
+      },
+      {
+       "id": "rare-drop-alert",
+       "text": "Rare drop alert",
+       "how": "Shows a card for every throw and flags rare plants.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Training",
+     "items": [
+      {
+       "id": "auto-train-pull-ups",
+       "text": "Auto Train (pull-ups)",
+       "how": "Trains strength at the bar.",
+       "proven": true
+      },
+      {
+       "id": "auto-click-the-2x-training-bonus",
+       "text": "Auto click the 2x training bonus",
+       "how": "Taps the x2 training pop-up.",
+       "proven": true
+      },
+      {
+       "id": "train-and-throw-cycle",
+       "text": "Train and throw cycle",
+       "how": "Trains for set seconds, then throws a set number of times.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Garden",
+     "items": [
+      {
+       "id": "auto-place-the-best-plants",
+       "text": "Auto Place the best plants",
+       "how": "Keeps the highest earning plants in the garden.",
+       "proven": true
+      },
+      {
+       "id": "auto-sell-with-keep-filters",
+       "text": "Auto Sell with keep filters",
+       "how": "Sells plants but keeps picked rarities, mutated and big plants.",
+       "proven": true
+      },
+      {
+       "id": "auto-fuse-plants",
+       "text": "Auto Fuse plants",
+       "how": "Fuses spare plants.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Shop and rewards",
+     "items": [
+      {
+       "id": "auto-buy-and-equip-the-best-seed",
+       "text": "Auto Buy and Equip the best seed",
+       "how": "Buys better seeds when affordable.",
+       "proven": true
+      },
+      {
+       "id": "auto-upgrade-the-training-bar",
+       "text": "Auto Upgrade the training bar",
+       "how": "Wood to Diamond as money allows.",
+       "proven": true
+      },
+      {
+       "id": "auto-expand-the-garden",
+       "text": "Auto Expand the garden",
+       "how": "Buys more garden slots.",
+       "proven": true
+      },
+      {
+       "id": "auto-claim-daily-gifts-and-offline-money",
+       "text": "Auto claim daily, gifts and offline money",
+       "how": "Collects every free reward.",
+       "proven": true
+      },
+      {
+       "id": "redeem-codes",
+       "text": "Redeem codes",
+       "how": "Redeems the current codes.",
+       "proven": true
+      },
+      {
+       "id": "anti-afk",
+       "text": "Anti AFK",
+       "how": "Stops the idle kick.",
+       "proven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": 6,
+   "universeId": 10629695169,
+   "placeId": 72858262610964,
+   "name": "🤠 Tap Simulator REBORN",
+   "creator": "Cursor Makers",
+   "created": "2026-08-04",
+   "genre": "Simulation",
+   "maxPlayers": 10,
+   "playing": 32730,
+   "visits": 70882321,
+   "icon": "https://tr.rbxcdn.com/180DAY-1a3bafc493f9debd26a118403155b18e/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-891c6d14c8b630ca1ea9c976e7781f16/768/432/Image/Png/noFilter",
+   "description": "👆 Welcome to Tap Simulator!\n\n💰 Tap anywhere to earn Coins!\n🥚 Hatch eggs for rare & secret pets!\n♻️ Rebirth to get even stronger!\n🏝️ Unlock new islands!\n🏆 Become the #1 tapper!\n\n👍 Like and ⭐ Favorite for new updates!\n\nMade with ❤️ by @dobdev & @Zued",
+   "tips": [
+    "Events rotate (Halloween had bosses and trick or treat). Keep event features in their own tab so they are easy to swap.",
+    "Hatching is the slow part, so the hatch animation toggle matters."
+   ],
+   "scripts": 22,
+   "unverified": false,
+   "groups": [
+    {
+     "name": "Farming",
+     "items": [
+      {
+       "id": "auto-tap",
+       "text": "Auto Tap",
+       "how": "Taps for coins nonstop.",
+       "proven": true
+      },
+      {
+       "id": "auto-rebirth",
+       "text": "Auto Rebirth",
+       "how": "Rebirths with the best affordable amount, or a chosen one.",
+       "proven": true
+      },
+      {
+       "id": "auto-buy-upgrades-and-skill-tree",
+       "text": "Auto Buy upgrades and skill tree",
+       "how": "Spends coins on upgrades.",
+       "proven": true
+      },
+      {
+       "id": "auto-unlock-islands",
+       "text": "Auto Unlock islands",
+       "how": "Opens the next island when affordable.",
+       "proven": true
+      },
+      {
+       "id": "auto-break-chests-and-world-targets",
+       "text": "Auto break chests and world targets",
+       "how": "Breaks chests, crates, meteors and coins.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Pets",
+     "items": [
+      {
+       "id": "auto-hatch-a-chosen-egg",
+       "text": "Auto Hatch a chosen egg",
+       "how": "Hatches the picked egg, multi hatch when affordable.",
+       "proven": true
+      },
+      {
+       "id": "remove-the-hatch-animation",
+       "text": "Remove the hatch animation",
+       "how": "Makes hatching fast.",
+       "proven": true
+      },
+      {
+       "id": "auto-equip-the-best-pets",
+       "text": "Auto Equip the best pets",
+       "how": "Keeps the strongest pets equipped.",
+       "proven": true
+      },
+      {
+       "id": "auto-craft-gold-diamond-and-rainbow",
+       "text": "Auto Craft gold, diamond and rainbow",
+       "how": "Crafts pets up a tier.",
+       "proven": true
+      },
+      {
+       "id": "auto-delete-weak-pets",
+       "text": "Auto delete weak pets",
+       "how": "Deletes pets below a filter.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Rewards and minigames",
+     "items": [
+      {
+       "id": "auto-claim-quests-index-chests-and-offline-rewards",
+       "text": "Auto claim quests, index, chests and offline rewards",
+       "how": "Collects every claim.",
+       "proven": true
+      },
+      {
+       "id": "auto-minigames",
+       "text": "Auto minigames",
+       "how": "Plays Memory Match, Digsite and Colosseum.",
+       "proven": true
+      },
+      {
+       "id": "redeem-codes",
+       "text": "Redeem codes",
+       "how": "Redeems the current codes.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Player",
+     "items": [
+      {
+       "id": "teleport-to-islands",
+       "text": "Teleport to islands",
+       "how": "Jumps between islands.",
+       "proven": true
+      },
+      {
+       "id": "anti-afk",
+       "text": "Anti AFK",
+       "how": "Stops the idle kick.",
+       "proven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": 7,
+   "universeId": 10770730129,
+   "placeId": 106931373443671,
+   "name": "Ragdoll Soccer",
+   "creator": "Ragdoll Athletics",
+   "created": "2026-10-13",
+   "genre": "Sports & Racing",
+   "maxPlayers": 8,
+   "playing": 30524,
+   "visits": 94218848,
+   "icon": "https://tr.rbxcdn.com/180DAY-b6539785ded0939d70e08d7d69d7966a/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-fd3eea7e3e98dadf633410cc815193bf/768/432/Image/Png/noFilter",
+   "description": "CODE: WELCOME\n\nSoccer physics engine\n\n- 4v4 quickplay\n- 8v8 pro servers with referees, penalties, free kicks, throw-ins, VAR, and offsides\n- Clubs mode to queue 4v4 with your friends\n- Practice mode\n\nYour patience is appreciated while we continue to improve the experience, as this game is in its early stages of development.",
+   "tips": [
+    "The Blue Lock: Rivals hub already has ball prediction and goal aim. Reuse it.",
+    "Fishy Hub uses the game's own shared modules for shots, so the shot data can be read from ReplicatedStorage."
+   ],
+   "scripts": 11,
+   "unverified": false,
+   "groups": [
+    {
+     "name": "Shooting",
+     "items": [
+      {
+       "id": "silent-aim-to-the-goal",
+       "text": "Silent Aim to the goal",
+       "how": "Shots go to a chosen corner, away from the keeper.",
+       "proven": true
+      },
+      {
+       "id": "auto-max-power-and-auto-curve",
+       "text": "Auto Max Power and Auto Curve",
+       "how": "Every shot at full power with curve.",
+       "proven": true
+      },
+      {
+       "id": "auto-shoot-near-the-goal",
+       "text": "Auto Shoot near the goal",
+       "how": "Shoots by itself inside a set distance.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Ball",
+     "items": [
+      {
+       "id": "auto-pickup-with-range",
+       "text": "Auto Pickup with range",
+       "how": "Grabs a loose ball nearby.",
+       "proven": true
+      },
+      {
+       "id": "auto-poke-to-steal",
+       "text": "Auto Poke to steal",
+       "how": "Knocks the ball off opponents in range.",
+       "proven": true
+      },
+      {
+       "id": "auto-dribble-and-tricks",
+       "text": "Auto Dribble and tricks",
+       "how": "Dribbles and does skill moves.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Defense",
+     "items": [
+      {
+       "id": "auto-goalie",
+       "text": "Auto Goalie",
+       "how": "Dives and saves shots.",
+       "proven": true
+      },
+      {
+       "id": "auto-tackle-with-no-cooldown",
+       "text": "Auto Tackle with no cooldown",
+       "how": "Tackles fast and often.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Player and visuals",
+     "items": [
+      {
+       "id": "infinite-sprint",
+       "text": "Infinite Sprint",
+       "how": "Never runs out of stamina.",
+       "proven": true
+      },
+      {
+       "id": "anti-ragdoll-and-instant-get-up",
+       "text": "Anti Ragdoll and instant get up",
+       "how": "Stays on your feet.",
+       "proven": true
+      },
+      {
+       "id": "walk-speed-boost",
+       "text": "Walk Speed boost",
+       "how": "Faster running.",
+       "proven": true
+      },
+      {
+       "id": "ball-esp-with-flight-path-and-landing-spot",
+       "text": "Ball ESP with flight path and landing spot",
+       "how": "Shows where the ball will land.",
+       "proven": true
+      },
+      {
+       "id": "player-esp",
+       "text": "Player ESP",
+       "how": "Shows players through walls.",
+       "proven": true
+      },
+      {
+       "id": "auto-claim-free-coins-and-quests",
+       "text": "Auto claim free coins and quests",
+       "how": "Collects free rewards.",
+       "proven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": 8,
+   "universeId": 10774784939,
+   "placeId": 128749725449995,
+   "name": "[🏹] Shoot Arrows For Animals!",
+   "creator": "+1 Games Club",
+   "created": "2026-11-05",
+   "genre": "Simulation",
+   "maxPlayers": 5,
+   "playing": 28785,
+   "visits": 15164897,
+   "icon": "https://tr.rbxcdn.com/180DAY-29f453aafb1a2ab894742123a3d30552/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-b64a30a77e1c2a996609ae04ac5ab37a/768/432/Image/Png/noFilter",
+   "description": "🏹 Welcome to Shoot Arrow for Animals!\n\nHow to Play:\n🎯 Shoot arrows as far as you can\n🦁 Attract and collect animals from different areas\n💰 Earn money from your animals\n🏹 Buy better bows to attract rarer animals\n💪 Train on bench press stands to gain Shot Power\n🌍 Reach new areas with stronger and rarer animals",
+   "tips": [
+    "Same studio layout as Throw Food For Animals, with bows instead of food and a bench press instead of pull-ups.",
+    "Ignore scripts that claim infinite money or free pets. Those are visual only."
+   ],
+   "scripts": 6,
+   "unverified": false,
+   "groups": [
+    {
+     "name": "Shooting",
+     "items": [
+      {
+       "id": "auto-shoot-with-perfect-power",
+       "text": "Auto Shoot with perfect power",
+       "how": "Shoots by itself with a perfect rating.",
+       "proven": true
+      },
+      {
+       "id": "skip-the-arrow-animation",
+       "text": "Skip the arrow animation",
+       "how": "Makes each shot quicker.",
+       "proven": true
+      },
+      {
+       "id": "choose-the-target-area",
+       "text": "Choose the target area",
+       "how": "Shoot at a picked area.",
+       "proven": true
+      },
+      {
+       "id": "auto-use-lucky-shots",
+       "text": "Auto use lucky shots",
+       "how": "Uses saved lucky shots.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Training",
+     "items": [
+      {
+       "id": "auto-train-bench-press",
+       "text": "Auto Train (bench press)",
+       "how": "Raises Shot Power.",
+       "proven": true
+      },
+      {
+       "id": "auto-click-the-2x-training-bonus",
+       "text": "Auto click the 2x training bonus",
+       "how": "Taps the x2 bonus.",
+       "proven": true
+      },
+      {
+       "id": "train-and-shoot-cycle",
+       "text": "Train and shoot cycle",
+       "how": "Train for a set time, then shoot.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Shop, animals and rewards",
+     "items": [
+      {
+       "id": "auto-buy-and-equip-the-best-bow",
+       "text": "Auto Buy and Equip the best bow",
+       "how": "Buys better bows when affordable.",
+       "proven": true
+      },
+      {
+       "id": "auto-upgrade-the-bench-and-base",
+       "text": "Auto Upgrade the bench and base",
+       "how": "Upgrades both when affordable.",
+       "proven": true
+      },
+      {
+       "id": "auto-place-the-best-animals",
+       "text": "Auto Place the best animals",
+       "how": "Keeps the best earners placed.",
+       "proven": true
+      },
+      {
+       "id": "auto-sell-extra-animals",
+       "text": "Auto Sell extra animals",
+       "how": "Sells spares.",
+       "proven": true
+      },
+      {
+       "id": "auto-index",
+       "text": "Auto Index",
+       "how": "Hunts animals missing from the index.",
+       "proven": true
+      },
+      {
+       "id": "auto-claim-rewards",
+       "text": "Auto claim rewards",
+       "how": "Collects free rewards.",
+       "proven": true
+      },
+      {
+       "id": "anti-afk",
+       "text": "Anti AFK",
+       "how": "Stops the idle kick.",
+       "proven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": 9,
+   "universeId": 10774071683,
+   "placeId": 90296841634441,
+   "name": "[🐟] Fish For Sea Animals",
+   "creator": "The Rusty Studio",
+   "created": "2026-10-31",
+   "genre": "Simulation",
+   "maxPlayers": 5,
+   "playing": 27129,
+   "visits": 10228791,
+   "icon": "https://tr.rbxcdn.com/180DAY-cef48697c19c9e099f7f45dc3afac49c/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-655b44000734dc1923e620c5f850d11b/768/432/Image/Png/noFilter",
+   "description": "🎣 **Welcome to Fish for Sea Animals!** 🦈\n\nCast your fishing rod into the ocean and catch incredible sea animals! 🌊 The farther you cast, the RARER and more VALUABLE the animals become! Can you catch them all?\n\n🐟 **HOW TO PLAY:**\n\n🎣 **Cast & Catch:** Throw your fishing line farther to catch increasingly rare sea animals!\n\n🦈 **Collect Animals:** Discover everything from tiny fish to GIANT legendary sea creatures!\n\n💰 **Earn Cash:** Place your sea animals in your base to generate money every second!\n\n🚀 **Upgrade:** Buy better fishing rods and bait to cast farther and catch even rarer animals!\n\n🌎 **Explore:** Unlock new ocean biomes filled with mysterious creatures!\n\n🏆 **Become the ULTIMATE fisherman and catch the RAREST sea animal!**\n\n⭐ Like the game and join the group for more updates!",
+   "tips": [
+    "Training on the barbell raises cast distance, which raises rarity.",
+    "Shares most of its loop with Fish for Secret Animals."
+   ],
+   "scripts": 6,
+   "unverified": false,
+   "groups": [
+    {
+     "name": "Fishing",
+     "items": [
+      {
+       "id": "auto-fish-with-instant-perfect-catch",
+       "text": "Auto Fish with instant perfect catch",
+       "how": "Casts and lands a perfect catch every time.",
+       "proven": true
+      },
+      {
+       "id": "auto-boss-fight",
+       "text": "Auto Boss Fight",
+       "how": "Plays the clash clicks in boss fights.",
+       "proven": true
+      },
+      {
+       "id": "auto-bait",
+       "text": "Auto Bait",
+       "how": "Uses bait automatically.",
+       "proven": true
+      },
+      {
+       "id": "rarity-and-mutation-alerts",
+       "text": "Rarity and mutation alerts",
+       "how": "Flags the catches that matter.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Training and upgrades",
+     "items": [
+      {
+       "id": "auto-lift-barbell-with-the-2x-boost",
+       "text": "Auto Lift (barbell) with the 2x boost",
+       "how": "Trains for longer casts.",
+       "proven": true
+      },
+      {
+       "id": "auto-upgrade-the-barbell",
+       "text": "Auto Upgrade the barbell",
+       "how": "Upgrades the barbell when affordable.",
+       "proven": true
+      },
+      {
+       "id": "auto-buy-the-best-rod",
+       "text": "Auto Buy the best rod",
+       "how": "Buys better rods when affordable.",
+       "proven": true
+      },
+      {
+       "id": "auto-base-upgrade",
+       "text": "Auto Base Upgrade",
+       "how": "Upgrades the base.",
+       "proven": true
+      },
+      {
+       "id": "auto-rebirth",
+       "text": "Auto Rebirth",
+       "how": "Rebirths when ready.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Animals and player",
+     "items": [
+      {
+       "id": "auto-equip-the-best-animals",
+       "text": "Auto Equip the best animals",
+       "how": "Keeps the base full of the best earners.",
+       "proven": true
+      },
+      {
+       "id": "auto-sell-extras",
+       "text": "Auto Sell extras",
+       "how": "Sells spare catches.",
+       "proven": true
+      },
+      {
+       "id": "speed-fly-and-noclip",
+       "text": "Speed, Fly and Noclip",
+       "how": "Movement controls.",
+       "proven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": 10,
+   "universeId": 10774051115,
+   "placeId": 126221718321318,
+   "name": "Clean The Ballpit!",
+   "creator": "Mutrix Games",
+   "created": "2026-10-31",
+   "genre": "Simulation",
+   "maxPlayers": 6,
+   "playing": 26225,
+   "visits": 19746709,
+   "icon": "https://tr.rbxcdn.com/180DAY-72b0c8bad0a0778f8246d840cd577092/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-6caff3afe57facdb306c79bc4ccc909b/768/432/Image/Png/noFilter",
+   "description": "Welcome to Clean The Ballpit! A game about picking up colorful plastic balls, a lot of them.\n\n💪Play with your friends to clean faster!\n🧹Relax, sit back, clean, sweep, organize & clean everything!\n🔥Collect rare objects, speedrun and complete fun stories!\n\n👍Like the game for more maps & updates!\n\n🏡Maps To Clean & Released Dates:\n\n-The House -Nov 4th\n-BloxMart - Nov 5th\n-The Fun Fair - Nov 6th\n-The Beach Boardwalk -Nov 8th\n-Bloxton Museum - Nov 10th\n-The Starlight Cruise - Nov 13th\n-The Space Station - Nov 16th\n-The Medieval Kingdom - Nov 20th\n-The Atlantis (Swim mode) - Nov 24th\n\n📫Use the mailbox to give us feedback & ideas!\n💾Progress Auto-Saves",
+   "tips": [
+    "New maps release on a schedule, so read the area list from the game instead of hard coding it.",
+    "The bag fills up, so selling at the right time is the core of the farm."
+   ],
+   "scripts": 5,
+   "unverified": false,
+   "groups": [
+    {
+     "name": "Cleaning",
+     "items": [
+      {
+       "id": "auto-collect-balls-with-a-radius",
+       "text": "Auto collect balls with a radius",
+       "how": "Picks up balls around the player.",
+       "proven": true
+      },
+      {
+       "id": "auto-collect-ground-rewards",
+       "text": "Auto collect ground rewards",
+       "how": "Grabs rewards lying on the floor.",
+       "proven": true
+      },
+      {
+       "id": "auto-sell-the-bag",
+       "text": "Auto Sell the bag",
+       "how": "Sells when the bag is full or at a chosen time.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Shop and upgrades",
+     "items": [
+      {
+       "id": "auto-buy-tools",
+       "text": "Auto Buy tools",
+       "how": "Buys better cleaning tools.",
+       "proven": true
+      },
+      {
+       "id": "auto-upgrade-with-priority",
+       "text": "Auto Upgrade with priority",
+       "how": "Buys upgrades in a chosen order.",
+       "proven": true
+      },
+      {
+       "id": "auto-upgrade-the-companion",
+       "text": "Auto Upgrade the companion",
+       "how": "Upgrades the helper companion.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Player",
+     "items": [
+      {
+       "id": "auto-enter-new-areas",
+       "text": "Auto enter new areas",
+       "how": "Moves into areas as they unlock.",
+       "proven": true
+      },
+      {
+       "id": "teleport-to-spawn-and-areas",
+       "text": "Teleport to spawn and areas",
+       "how": "Quick travel.",
+       "proven": true
+      },
+      {
+       "id": "speed-jump-and-gravity",
+       "text": "Speed, jump and gravity",
+       "how": "Movement controls.",
+       "proven": true
+      },
+      {
+       "id": "auto-rejoin-and-anti-afk",
+       "text": "Auto rejoin and Anti AFK",
+       "how": "Keeps the farm running.",
+       "proven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": 11,
+   "universeId": 10777337522,
+   "placeId": 81268852194868,
+   "name": "Crash Engine",
+   "creator": "Softbody Games",
+   "created": "2026-11-17",
+   "genre": "Simulation",
+   "maxPlayers": 24,
+   "playing": 25796,
+   "visits": 2413329,
+   "icon": "https://tr.rbxcdn.com/180DAY-d0646163467e287e942e8f9f38628aa3/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-f4e394d3901825e204d7d75d9da6454d/768/432/Image/Png/noFilter",
+   "description": "Real soft-body car physics. Crash into anything and watch the car bend, break and fall apart right where it hit.\n\nEverything is realistic:\n• Every car has its own engine sound, weight and handling\n• Realistic driving: suspension, grip, skids and tire marks\n• Realistic crashes: metal bends, glass breaks, parts tear off, and it all sounds like it should\n\nGrab and throw cars, place obstacles, rewind every crash, and play with friends in private servers.\n\nTags: Softbody, Flexbody, Destruction, Physics, Beam",
+   "tips": [
+    "Created 17 Nov 2026. No public scripts exist yet, so nothing below is proven. Check each one in game before building it.",
+    "The game itself lets players grab and throw cars, place obstacles and rewind crashes."
+   ],
+   "scripts": 0,
+   "unverified": true,
+   "groups": [
+    {
+     "name": "Check in game first",
+     "items": [
+      {
+       "id": "car-speed-boost",
+       "text": "Car speed boost",
+       "how": "More speed for the car the player is driving.",
+       "proven": false
+      },
+      {
+       "id": "car-fly",
+       "text": "Car fly",
+       "how": "Fly the car the player is driving.",
+       "proven": false
+      },
+      {
+       "id": "teleport-to-map-spots",
+       "text": "Teleport to map spots",
+       "how": "Quick travel around the map.",
+       "proven": false
+      },
+      {
+       "id": "walk-speed-fly-and-noclip",
+       "text": "Walk Speed, Fly and Noclip",
+       "how": "Movement controls on foot.",
+       "proven": false
+      },
+      {
+       "id": "anti-afk",
+       "text": "Anti AFK",
+       "how": "Stops the idle kick.",
+       "proven": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": 12,
+   "universeId": 10768905764,
+   "placeId": 80392427444524,
+   "name": "Build Your World! 🔨",
+   "creator": "Cozy Games!",
+   "created": "2026-10-01",
+   "genre": "Simulation",
+   "maxPlayers": 8,
+   "playing": 25115,
+   "visits": 26798083,
+   "icon": "https://tr.rbxcdn.com/180DAY-6ad70d697f8adf3911ec9ff8c2d82c4e/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-abb75f2822cb309de5ffeeb86f816f4d/768/432/Image/Png/noFilter",
+   "description": "🏡 GET YOUR OWN PLOT & BUILD ANYTHING! 🔨\n\n💾 Builds save in FREE private servers!\n\n🛋️ Hundreds of blocks & 100+ furniture\n🐴 Ride horses & raise pets\n📩 Build with friends on your plot\n😈 Troll other plots with TNT & tornadoes\n🛡️ Protect your base from trolls",
+   "tips": [
+    "No public scripts exist yet, so nothing below is proven. Check each one in game before building it.",
+    "Builds save in free private servers. Each player gets a plot."
+   ],
+   "scripts": 0,
+   "unverified": true,
+   "groups": [
+    {
+     "name": "Check in game first",
+     "items": [
+      {
+       "id": "fly-and-noclip-while-building",
+       "text": "Fly and Noclip while building",
+       "how": "Reach high spots on the plot easily.",
+       "proven": false
+      },
+      {
+       "id": "walk-speed",
+       "text": "Walk Speed",
+       "how": "Faster movement.",
+       "proven": false
+      },
+      {
+       "id": "teleport-to-any-plot",
+       "text": "Teleport to any plot",
+       "how": "Quick travel between plots.",
+       "proven": false
+      },
+      {
+       "id": "horse-speed-boost",
+       "text": "Horse speed boost",
+       "how": "Faster riding.",
+       "proven": false
+      },
+      {
+       "id": "anti-afk",
+       "text": "Anti AFK",
+       "how": "Stops the idle kick.",
+       "proven": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": 13,
+   "universeId": 1202096104,
+   "placeId": 3351674303,
+   "name": "Driving Empire [✨NEW LIMITED ✨]",
+   "creator": "Driving Empire by Voldex",
+   "created": "2019-06-23",
+   "genre": "Simulation",
+   "maxPlayers": 22,
+   "playing": 22186,
+   "visits": 3472894346,
+   "icon": "https://tr.rbxcdn.com/180DAY-1aa4c1e96aff6cb501b4fdf1490423d0/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-69a62c0602ce44c0ef8b8d945b07c9b1/768/432/Image/Png/noFilter",
+   "description": "Welcome to Driving Empire, the #1 driving experience on Roblox!\n\n❗Latest Update | November 20, 2026❗\n🏎️ New Limited\n⚙️ Redesigned Settings menu\n🔊 Improved sounds for other players’ cars\n\n🏁 Realistic open-world driving, racing simulation & RP experience\n🏎️ 300+ cars and boats to choose\n🪪 Licensed brands like Lamborghini, McLaren, Porsche, Audi & more!\n🎨 Deep car customization, tuning & roleplay possibilities\n🏅 Race & compete with your friends\n🏆 Show off your cars at community events & car meets\n\nThe Driving Empire experience is brought to you exclusively by Voldex (owners of Brookhaven RP & NFL Universe Football) . Except where expressly indicated, no feature of the Driving Empire experience, including the designs of our vehicles, indicates the endorsement, sponsorship, or license of any trademark owner.\n\nAll rights reserved. All other trademarks are property of their respective owners.",
+   "tips": [
+    "Delivery is the money farm most scripts lead with (people quote 10M an hour).",
+    "Voldex updates often (latest 20 Nov 2026). Keep job and race remotes in one table."
+   ],
+   "scripts": 25,
+   "unverified": false,
+   "groups": [
+    {
+     "name": "Money jobs",
+     "items": [
+      {
+       "id": "auto-delivery-job",
+       "text": "Auto Delivery job",
+       "how": "Picks up and delivers packages on a loop.",
+       "proven": true
+      },
+      {
+       "id": "auto-bust-atms-and-crime-scenes",
+       "text": "Auto bust ATMs and crime scenes",
+       "how": "Criminal job farm.",
+       "proven": true
+      },
+      {
+       "id": "auto-arrests",
+       "text": "Auto arrests",
+       "how": "Police job farm.",
+       "proven": true
+      },
+      {
+       "id": "auto-security-job",
+       "text": "Auto Security job",
+       "how": "Keeps the security shift running.",
+       "proven": true
+      },
+      {
+       "id": "auto-bank-heist",
+       "text": "Auto Bank Heist",
+       "how": "Robs the bank and cashes out.",
+       "proven": true
+      },
+      {
+       "id": "pick-or-rotate-jobs",
+       "text": "Pick or rotate jobs",
+       "how": "Choose one job or rotate all of them.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Races and car",
+     "items": [
+      {
+       "id": "auto-race-solo-and-multiplayer",
+       "text": "Auto Race (solo and multiplayer)",
+       "how": "Joins and finishes races.",
+       "proven": true
+      },
+      {
+       "id": "car-speed-brakes-and-infinite-boost",
+       "text": "Car speed, brakes and infinite boost",
+       "how": "Car tuning while driving.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Rewards",
+     "items": [
+      {
+       "id": "auto-claim-playtime-quests-and-collections",
+       "text": "Auto claim playtime, quests and collections",
+       "how": "Collects every free claim.",
+       "proven": true
+      },
+      {
+       "id": "redeem-all-codes-and-open-crates",
+       "text": "Redeem all codes and open crates",
+       "how": "Uses codes and opens owned crates.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Player",
+     "items": [
+      {
+       "id": "teleport-to-any-destination",
+       "text": "Teleport to any destination",
+       "how": "Quick travel.",
+       "proven": true
+      },
+      {
+       "id": "walk-speed-infinite-jump-and-noclip",
+       "text": "Walk Speed, Infinite Jump and Noclip",
+       "how": "Movement on foot.",
+       "proven": true
+      },
+      {
+       "id": "anti-afk-rejoin-on-kick-and-server-hop",
+       "text": "Anti AFK, rejoin on kick and server hop",
+       "how": "Keeps the farm running.",
+       "proven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": 14,
+   "universeId": 10773149360,
+   "placeId": 73547227876007,
+   "name": "Half Punch",
+   "creator": "The Big G Studio",
+   "created": "2026-10-26",
+   "genre": "Action",
+   "maxPlayers": 7,
+   "playing": 21651,
+   "visits": 17716890,
+   "icon": "https://tr.rbxcdn.com/180DAY-3ec7576ce77f9359563cc4fb73312a70/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-35cf8711a05e53ef2c55606043d49019/768/432/Image/Png/noFilter",
+   "description": "Half Punch is a physic-based fighting game inspired by Half Sword.\n\n!! JOIN A PRIVATE SERVER IF YOU WANT TO PLAY WITH BOTS !!",
+   "tips": [
+    "Private servers have bots. Test every combat feature on them first.",
+    "Knockdowns end fights, so anti knockback and fast get up are high value."
+   ],
+   "scripts": 4,
+   "unverified": false,
+   "groups": [
+    {
+     "name": "Combat",
+     "items": [
+      {
+       "id": "kill-aura-with-range-and-hit-speed",
+       "text": "Kill Aura with range and hit speed",
+       "how": "Punches anyone in range.",
+       "proven": true
+      },
+      {
+       "id": "punch-amplifier",
+       "text": "Punch amplifier",
+       "how": "Multiplies punch force.",
+       "proven": true
+      },
+      {
+       "id": "auto-punch-and-auto-grab-slam",
+       "text": "Auto Punch and Auto Grab Slam",
+       "how": "Attacks and grab slams by itself.",
+       "proven": true
+      },
+      {
+       "id": "no-cooldown",
+       "text": "No cooldown",
+       "how": "Removes attack cooldowns.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Farming",
+     "items": [
+      {
+       "id": "auto-kill-farm",
+       "text": "Auto Kill Farm",
+       "how": "Finds targets, fights and respawns when knocked out.",
+       "proven": true
+      },
+      {
+       "id": "auto-queue-and-auto-give-up",
+       "text": "Auto Queue and Auto Give Up",
+       "how": "Queues for fights and gives up to restart fast.",
+       "proven": true
+      },
+      {
+       "id": "auto-upgrade",
+       "text": "Auto Upgrade",
+       "how": "Buys upgrades.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Player",
+     "items": [
+      {
+       "id": "infinite-stamina",
+       "text": "Infinite Stamina",
+       "how": "Never runs out of stamina.",
+       "proven": true
+      },
+      {
+       "id": "anti-knockback-and-auto-get-up",
+       "text": "Anti knockback and auto get up",
+       "how": "Stays standing and gets up fast.",
+       "proven": true
+      },
+      {
+       "id": "speed",
+       "text": "Speed",
+       "how": "Faster movement.",
+       "proven": true
+      },
+      {
+       "id": "player-esp",
+       "text": "Player ESP",
+       "how": "Shows players through walls.",
+       "proven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": 15,
+   "universeId": 10773416193,
+   "placeId": 78884249003161,
+   "name": "Voxel Wars",
+   "creator": "Voxel Front",
+   "created": "2026-10-28",
+   "genre": "Shooter",
+   "maxPlayers": 30,
+   "playing": 21712,
+   "visits": 29203239,
+   "icon": "https://tr.rbxcdn.com/180DAY-5d3f344ebc8fd9de388dde32dc8eb1c4/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-d6e17c0ae92619ca325fe7d78d17b28b/768/432/Image/Png/noFilter",
+   "description": "Welcome to VOXEL WARS, the war game where everything can be destroyed! Jump into 15v15 battles, blow through walls, and wipe out the enemy base block by block.\n\n💥 DESTROY walls, bunkers, towers and buildings\n🪖 FIGHT in tanks, helicopters and jeeps, or on foot\n🔥 EARN killstreaks like airstrikes and a gunship\n🔨 BUILD turrets and steel cover with your hammer\n\nVote for the next map and mode after every round, and level up to unlock new guns and gear.\n\nPlay on PC, phones, tablets and controllers.\n\nTags: War, Battle, FPS, Shooter, Military, Army, Tank, Helicopter, Voxel, Destruction, Guns, PVP, Combat",
+   "tips": [
+    "Port the BloxStrike hub's aim, FOV circle and ESP first.",
+    "ReefHub hooks the FireRifle remote for silent aim, and bots are separate rigs (Blues and Reds), so target both."
+   ],
+   "scripts": 9,
+   "unverified": false,
+   "groups": [
+    {
+     "name": "Aim",
+     "items": [
+      {
+       "id": "silent-aim-for-all-guns",
+       "text": "Silent Aim for all guns",
+       "how": "Shots go to the target, with sniper drop compensation.",
+       "proven": true
+      },
+      {
+       "id": "aimbot-with-fov-and-smoothing",
+       "text": "Aimbot with FOV and smoothing",
+       "how": "Moves the camera onto the target while a key is held.",
+       "proven": true
+      },
+      {
+       "id": "triggerbot",
+       "text": "Triggerbot",
+       "how": "Fires when the crosshair is on a target.",
+       "proven": true
+      },
+      {
+       "id": "team-bot-and-spawn-protection-checks",
+       "text": "Team, bot and spawn protection checks",
+       "how": "Pick players or bots, skip teammates and spawn protected targets.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Gun mods",
+     "items": [
+      {
+       "id": "no-recoil-and-no-spread",
+       "text": "No Recoil and No Spread",
+       "how": "Steady, accurate shots.",
+       "proven": true
+      },
+      {
+       "id": "fast-reload-and-rapid-fire",
+       "text": "Fast Reload and Rapid Fire",
+       "how": "Faster guns.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Visuals and player",
+     "items": [
+      {
+       "id": "esp-boxes-names-health-distance-tracers-chams",
+       "text": "ESP: boxes, names, health, distance, tracers, chams",
+       "how": "For players and bots.",
+       "proven": true
+      },
+      {
+       "id": "speed-fly-and-no-collision",
+       "text": "Speed, Fly and No collision",
+       "how": "Movement controls.",
+       "proven": true
+      },
+      {
+       "id": "skin-changer",
+       "text": "Skin changer",
+       "how": "Changes gun skins locally.",
+       "proven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": 16,
+   "universeId": 10774303559,
+   "placeId": 107192230357786,
+   "name": "Fish for Secret Animals!",
+   "creator": "Chill Shark",
+   "created": "2026-11-02",
+   "genre": "Simulation",
+   "maxPlayers": 5,
+   "playing": 19379,
+   "visits": 9299848,
+   "icon": "https://tr.rbxcdn.com/180DAY-9aa3b3a736f047a61445fa6da45477c4/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-3fd60eeae5c99c4223b7ba9cd430bec2/768/432/Image/Png/noFilter",
+   "description": "****Originally Catch Rare Fish, name has been changed****\n\n🎣 **Welcome to Fish for Secret Animals** 🦈\n\n🌊 Cast your line across different biomes!\n\n🐟 Catch rare fish and massive sea beasts!\n\n✨ Discover crazy mutations and legendary catches!\n\n💰 Sell your catches, upgrade your gear, and boost your luck!\n\nLike and favorite to never miss out on updates!",
+   "tips": [
+    "Same pull-up training loop as the other animal games, with a pen for placed animals.",
+    "Events boost luck, and some scripts only fish during events."
+   ],
+   "scripts": 10,
+   "unverified": false,
+   "groups": [
+    {
+     "name": "Fishing",
+     "items": [
+      {
+       "id": "auto-fish-with-a-perfect-cast",
+       "text": "Auto Fish with a perfect cast",
+       "how": "Casts and reels perfectly every time.",
+       "proven": true
+      },
+      {
+       "id": "skip-catch-cutscenes",
+       "text": "Skip catch cutscenes",
+       "how": "Makes each catch faster.",
+       "proven": true
+      },
+      {
+       "id": "fish-only-during-events",
+       "text": "Fish only during events",
+       "how": "Waits for luck events, then fishes.",
+       "proven": true
+      },
+      {
+       "id": "rare-catch-alerts",
+       "text": "Rare catch alerts",
+       "how": "Flags rare and mutated catches.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Training and shop",
+     "items": [
+      {
+       "id": "auto-train-on-the-pull-up-bar-with-2x",
+       "text": "Auto Train on the pull-up bar with 2x",
+       "how": "Raises Power.",
+       "proven": true
+      },
+      {
+       "id": "train-and-fish-cycle",
+       "text": "Train and fish cycle",
+       "how": "Train for a set time, then fish.",
+       "proven": true
+      },
+      {
+       "id": "auto-upgrade-the-pull-up-bar",
+       "text": "Auto Upgrade the pull-up bar",
+       "how": "Upgrades the bar when affordable.",
+       "proven": true
+      },
+      {
+       "id": "auto-buy-and-equip-the-best-rod",
+       "text": "Auto Buy and Equip the best rod",
+       "how": "Buys better rods when affordable.",
+       "proven": true
+      },
+      {
+       "id": "auto-buy-and-equip-the-best-bait",
+       "text": "Auto Buy and Equip the best bait",
+       "how": "Buys better bait.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Animals and rewards",
+     "items": [
+      {
+       "id": "auto-place-the-best-animals-in-the-pen",
+       "text": "Auto Place the best animals in the pen",
+       "how": "Fills the pen with the best earners and upgrades it.",
+       "proven": true
+      },
+      {
+       "id": "auto-sell-by-rarity-and-mutation",
+       "text": "Auto Sell by rarity and mutation",
+       "how": "Sells but keeps picked rarities and mutations.",
+       "proven": true
+      },
+      {
+       "id": "auto-hatch-eggs",
+       "text": "Auto Hatch eggs",
+       "how": "Places and hatches eggs in nests.",
+       "proven": true
+      },
+      {
+       "id": "auto-claim-index-and-offline-rewards",
+       "text": "Auto claim index and offline rewards",
+       "how": "Collects every claim.",
+       "proven": true
+      },
+      {
+       "id": "speed-fly-and-noclip",
+       "text": "Speed, Fly and Noclip",
+       "how": "Movement controls.",
+       "proven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": 17,
+   "universeId": 10701622575,
+   "placeId": 133151378618377,
+   "name": "Steal an Anime Pack",
+   "creator": "Anime Tuff Games",
+   "created": "2026-08-14",
+   "genre": "Simulation",
+   "maxPlayers": 5,
+   "playing": 18120,
+   "visits": 27177816,
+   "icon": "https://tr.rbxcdn.com/180DAY-3872d1a82882ac6d4e1f26bf5060c8c2/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-ecf0604a98882731b4a48d4a44f3017e/768/432/Image/Png/noFilter",
+   "description": "🚨 NEW CODES at 50K LIKES! 🚨\n\nWelcome to Steal an Anime Pack! 👋\n\nHow to Play:\n🔥 Steal anime packs to unlock rare units\n⚡ Train to get faster, 🍀 Increase your luck\n💵 Build the best collection and earn crazy cash amount\n✨ Discover many features: Dugeons⚔️, Mutations🧬 and more!\n\n❤️ Join our community server to stay updated (Leaks, Codes..) ❤️",
+   "tips": [
+    "Same genre as Steal An Egg, our biggest hub. Start from its steal and place code.",
+    "Fishy Hub finds packs by tag: SpawnedPack for world packs and PlacedPack for plot packs, with data in PacksConfig."
+   ],
+   "scripts": 10,
+   "unverified": false,
+   "groups": [
+    {
+     "name": "Stealing",
+     "items": [
+      {
+       "id": "auto-steal-packs",
+       "text": "Auto Steal packs",
+       "how": "Steals packs using zone and rarity filters and a priority order.",
+       "proven": true
+      },
+      {
+       "id": "auto-place-stolen-packs",
+       "text": "Auto Place stolen packs",
+       "how": "Places packs on the plot.",
+       "proven": true
+      },
+      {
+       "id": "walk-speed-and-carry-speed",
+       "text": "Walk Speed and Carry Speed",
+       "how": "Separate speeds for walking and carrying.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Units",
+     "items": [
+      {
+       "id": "auto-open-grown-packs",
+       "text": "Auto Open grown packs",
+       "how": "Opens packs when they are ready.",
+       "proven": true
+      },
+      {
+       "id": "auto-equip-the-best-units",
+       "text": "Auto Equip the best units",
+       "how": "Keeps the strongest units equipped.",
+       "proven": true
+      },
+      {
+       "id": "auto-merge-and-fuse",
+       "text": "Auto Merge and Fuse",
+       "how": "Combines spare copies.",
+       "proven": true
+      },
+      {
+       "id": "auto-sell-units-by-rarity",
+       "text": "Auto Sell units by rarity",
+       "how": "Sells below a picked rarity, mutated optional.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Progress",
+     "items": [
+      {
+       "id": "auto-train-treadmill-with-the-2x-bonus",
+       "text": "Auto Train (treadmill) with the 2x bonus",
+       "how": "Raises speed.",
+       "proven": true
+      },
+      {
+       "id": "upgrade-luck-and-the-treadmill",
+       "text": "Upgrade luck and the treadmill",
+       "how": "Buys luck and treadmill upgrades.",
+       "proven": true
+      },
+      {
+       "id": "auto-rebirth",
+       "text": "Auto Rebirth",
+       "how": "Rebirths when ready.",
+       "proven": true
+      },
+      {
+       "id": "auto-dungeon",
+       "text": "Auto Dungeon",
+       "how": "Plays dungeons.",
+       "proven": true
+      },
+      {
+       "id": "auto-buy-the-best-aura-and-coach",
+       "text": "Auto buy the best aura and coach",
+       "how": "Buys aura and coach upgrades.",
+       "proven": true
+      },
+      {
+       "id": "auto-claim-index-and-rewards",
+       "text": "Auto claim index and rewards",
+       "how": "Collects every claim.",
+       "proven": true
+      },
+      {
+       "id": "anti-afk",
+       "text": "Anti AFK",
+       "how": "Stops the idle kick.",
+       "proven": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "order": 18,
+   "universeId": 9167377564,
+   "placeId": 70411440483149,
+   "name": "100 Days at Sea",
+   "creator": "Stranded Devs",
+   "created": "2025-11-14",
+   "genre": "Survival",
+   "maxPlayers": 27,
+   "playing": 17735,
+   "visits": 456398858,
+   "icon": "https://tr.rbxcdn.com/180DAY-39a46132e9e5bdeea6203ef8bc4bc325/512/512/Image/Png/noFilter",
+   "thumb": "https://tr.rbxcdn.com/180DAY-59561ce01bc1ebaffa01b7739feca185/768/432/Image/Png/noFilter",
+   "description": "Inspired by 99 Nights in The Forest created by Grandma's Favorite Games\n\n🏴‍☠️ You are sent on a mission to the middle of the ocean.\n🏴‍☠️ You must uncover the mystery of the Bermuda Triangle...\n✅ Survive 100 days and get rich!\n\nAn open-world survival game where exploration and base building are key to survival.\n\nHOW TO PLAY:\n🔩 Grab resources or hook them with your harpoon.\n🔨 Build your raft base with structures and defenses.\n🗺️ Explore the sea and visit mysterious islands.\n⚔️ Find weapons and take on fearsome foes!",
+   "tips": [
+    "Inspired by 99 Nights in the Forest, so the bonfire fuel loop and kill aura work the same way.",
+    "Raids come at night. Kill aura that switches on only for raids is a nice touch."
+   ],
+   "scripts": 6,
+   "unverified": false,
+   "groups": [
+    {
+     "name": "Farming",
+     "items": [
+      {
+       "id": "auto-farm-wood-iron-and-fuel",
+       "text": "Auto farm wood, iron and fuel",
+       "how": "Gathers the picked resources.",
+       "proven": true
+      },
+      {
+       "id": "bring-all-items",
+       "text": "Bring all items",
+       "how": "Pulls resources and items to the player.",
+       "proven": true
+      },
+      {
+       "id": "auto-open-chests",
+       "text": "Auto open chests",
+       "how": "Opens chests and comes back home.",
+       "proven": true
+      },
+      {
+       "id": "auto-fuel-the-bonfire",
+       "text": "Auto fuel the bonfire",
+       "how": "Keeps the bonfire fuelled and levels it.",
+       "proven": true
+      },
+      {
+       "id": "auto-craft",
+       "text": "Auto Craft",
+       "how": "Crafts a picked item.",
+       "proven": true
+      },
+      {
+       "id": "auto-buy-from-the-merchant",
+       "text": "Auto Buy from the merchant",
+       "how": "Buys a picked item.",
+       "proven": true
+      },
+      {
+       "id": "auto-gather-food",
+       "text": "Auto gather food",
+       "how": "Collects food when hunger drops.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Combat",
+     "items": [
+      {
+       "id": "kill-aura",
+       "text": "Kill Aura",
+       "how": "Hits enemies in range, raids only option.",
+       "proven": true
+      },
+      {
+       "id": "auto-revive-teammates",
+       "text": "Auto revive teammates",
+       "how": "Revives the crew.",
+       "proven": true
+      },
+      {
+       "id": "god-mode",
+       "text": "God mode",
+       "how": "The player does not die.",
+       "proven": true
+      }
+     ]
+    },
+    {
+     "name": "Player and visuals",
+     "items": [
+      {
+       "id": "teleport-to-islands-raft-and-campfire",
+       "text": "Teleport to islands, raft and campfire",
+       "how": "Quick travel.",
+       "proven": true
+      },
+      {
+       "id": "esp-for-items-chests-and-trees",
+       "text": "ESP for items, chests and trees",
+       "how": "Shows them through walls.",
+       "proven": true
+      },
+      {
+       "id": "speed-fly-noclip-and-infinite-jump",
+       "text": "Speed, Fly, Noclip and Infinite Jump",
+       "how": "Movement controls.",
+       "proven": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

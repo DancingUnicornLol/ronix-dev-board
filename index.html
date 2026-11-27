@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ronix Dev Board</title>
+<meta name="description" content="Ronix Studios build queue. Live Roblox data and a shared checklist for every requested game.">
+<meta name="theme-color" content="#05060f">
+<meta property="og:title" content="Ronix Dev Board">
+<meta property="og:description" content="Live build queue for the Ronix Hub developers.">
+<meta property="og:image" content="logo.png">
+<link rel="icon" href="logo.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span><span class="blob b5"></span>
+  <div class="grain"></div>
+</div>
+
+<header class="topbar glass" id="topbar">
+  <a class="brand" href="./" aria-label="Ronix Dev Board home">
+    <img src="logo.png" alt="" width="34" height="34">
+    <span class="brand-txt"><b>RONIX</b><i>Dev Board</i></span>
+  </a>
+  <div class="top-actions">
+    <button class="pill" id="helpPill" type="button" aria-label="How it works">?</button>
+    <button class="pill sync" id="syncPill" type="button" aria-live="polite"><span class="dot"></span><span class="lbl">Starting</span></button>
+    <button class="pill who" id="whoPill" type="button" title="Change your name"><span class="lbl">Your name</span></button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <section class="hero glass" aria-labelledby="heroTitle">
+    <p class="eyebrow">Ronix Hub · <span id="genDate"></span></p>
+    <h1 id="heroTitle">Build queue</h1>
+    <p class="sub">Scripts Draig wants made. Most played games are at the top.</p>
+    <div class="stats">
+      <div class="stat"><span class="k">Games</span><span class="v" id="sGames">0</span></div>
+      <div class="stat"><span class="k">Features done</span><span class="v" id="sFeat">0</span></div>
+      <div class="stat"><span class="k">Finished</span><span class="v" id="sShip">0</span></div>
+    </div>
+    <div class="bar big" aria-label="Overall progress"><span class="fill" id="sBar"></span><span class="bar-txt" id="sPct">0%</span></div>
+  </section>
+
+  <section class="howto glass" id="howto" aria-labelledby="howTitle">
+    <h2 id="howTitle">How it works</h2>
+    <ol class="steps">
+      <li><b>Pick a game.</b> The most played ones are at the top.</li>
+      <li><b>Tap "What to build"</b> and tick a feature once it works in game. The game moves to <em>Working</em> by itself.</li>
+      <li><b>Set it to Testing</b> when every feature works, and send the script to Draig. He sets it to <em>Finished</em>.</li>
+    </ol>
+    <p class="rules"><b>Every script:</b> Ronix Rayfield UI · works on mobile and PC · settings save · no other hub names in it.</p>
+    <p class="rules">Ticking asks for your name once, and the team code from Draig. Everyone sees your ticks within a few seconds.</p>
+    <button class="btn gold" id="howOk" type="button">Got it</button>
+  </section>
+
+  <section class="toolbar glass" aria-label="Find a game">
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search a game or feature" autocomplete="off">
+    </label>
+    <div class="seg filter" id="filter" role="group" aria-label="Show"></div>
+  </section>
+
+  <section id="list" class="list" aria-label="Games"></section>
+  <p class="empty glass" id="empty" hidden>No games match that.</p>
+
+  <section class="activity glass" id="activity" aria-label="Recent changes">
+    <button class="act-head" id="actToggle" type="button" aria-expanded="false">
+      <span class="dot"></span><span>Recent changes</span><span class="act-count" id="actCount"></span>
+      <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+    </button>
+    <ol class="act-list" id="actList" hidden></ol>
+  </section>
+
+  <footer class="foot">
+    <span>Ronix Studios</span><span>·</span><span id="footLive">Player counts from the Roblox API</span>
+  </footer>
+</main>
+
+<div class="modal-wrap" id="modal" hidden>
+  <div class="modal glass" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <h2 id="mTitle"></h2>
+    <div id="mBody"></div>
+    <div class="m-actions" id="mActions"></div>
+  </div>
+</div>
+<div class="toast glass" id="toast" role="status" hidden></div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
